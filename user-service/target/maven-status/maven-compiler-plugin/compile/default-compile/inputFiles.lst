@@ -1,0 +1,8 @@
+/home/josh/Documents/MicroserviceswithKafka/user-service/src/main/java/com/microservices/user/dto/UserDto.java
+/home/josh/Documents/MicroserviceswithKafka/user-service/src/main/java/com/microservices/user/controller/UserController.java
+/home/josh/Documents/MicroserviceswithKafka/user-service/src/main/java/com/microservices/user/model/User.java
+/home/josh/Documents/MicroserviceswithKafka/user-service/src/main/java/com/microservices/user/repository/UserRepository.java
+/home/josh/Documents/MicroserviceswithKafka/user-service/src/main/java/com/microservices/user/UserServiceApplication.java
+/home/josh/Documents/MicroserviceswithKafka/user-service/src/main/java/com/microservices/user/config/KafkaConfig.java
+/home/josh/Documents/MicroserviceswithKafka/user-service/src/main/java/com/microservices/user/service/impl/UserServiceImpl.java
+/home/josh/Documents/MicroserviceswithKafka/user-service/src/main/java/com/microservices/user/service/UserService.java

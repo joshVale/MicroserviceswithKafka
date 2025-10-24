@@ -1,0 +1,52 @@
+{
+  "id": "microservices-kafka-env",
+  "name": "Microservices with Kafka Environment",
+  "values": [
+    {
+      "key": "user_service_url",
+      "value": "http://localhost:8081",
+      "enabled": true
+    },
+    {
+      "key": "order_service_url",
+      "value": "http://localhost:8082",
+      "enabled": true
+    },
+    {
+      "key": "product_service_url",
+      "value": "http://localhost:8083",
+      "enabled": true
+    },
+    {
+      "key": "notification_service_url",
+      "value": "http://localhost:8084",
+      "enabled": true
+    },
+    {
+      "key": "kafka_url",
+      "value": "localhost:9092",
+      "enabled": true
+    },
+    {
+      "key": "postgres_user_url",
+      "value": "localhost:5436",
+      "enabled": true
+    },
+    {
+      "key": "postgres_order_url",
+      "value": "localhost:5437",
+      "enabled": true
+    },
+    {
+      "key": "postgres_product_url",
+      "value": "localhost:5438",
+      "enabled": true
+    },
+    {
+      "key": "postgres_notification_url",
+      "value": "localhost:5439",
+      "enabled": true
+    }
+  ],
+  "_postman_variable_scope": "environment"
+}

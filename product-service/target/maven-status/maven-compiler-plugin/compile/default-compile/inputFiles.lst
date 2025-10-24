@@ -1,0 +1,8 @@
+/home/josh/Documents/MicroserviceswithKafka/product-service/src/main/java/com/microservices/product/repository/ProductRepository.java
+/home/josh/Documents/MicroserviceswithKafka/product-service/src/main/java/com/microservices/product/controller/ProductController.java
+/home/josh/Documents/MicroserviceswithKafka/product-service/src/main/java/com/microservices/product/service/impl/ProductServiceImpl.java
+/home/josh/Documents/MicroserviceswithKafka/product-service/src/main/java/com/microservices/product/ProductServiceApplication.java
+/home/josh/Documents/MicroserviceswithKafka/product-service/src/main/java/com/microservices/product/dto/ProductDto.java
+/home/josh/Documents/MicroserviceswithKafka/product-service/src/main/java/com/microservices/product/config/KafkaConfig.java
+/home/josh/Documents/MicroserviceswithKafka/product-service/src/main/java/com/microservices/product/service/ProductService.java
+/home/josh/Documents/MicroserviceswithKafka/product-service/src/main/java/com/microservices/product/model/Product.java
